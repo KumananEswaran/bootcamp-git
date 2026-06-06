@@ -6,3 +6,4 @@ Belajar git workflow lokal.
 ## Senarai Arahan
 ## Tarikh
 ## Diubah dari laptop
+## Diubah dari salinan kedua
